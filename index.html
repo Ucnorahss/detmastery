@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>DETMastery | Duolingo Mock Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<header>
+    <h1>DETMastery Mock Test</h1>
+    <div class="timer">Time Remaining: <span id="time">45:00</span></div>
+</header>
+
+<div id="section-container">
+
+    <!-- SECTION 1: READ AND SELECT -->
+    <div class="section active">
+        <h2>Read and Select Real English Words</h2>
+        <p>Select all real English words:</p>
+        <div class="word-grid">
+            <label><input type="checkbox" value="apple"> apple</label>
+            <label><input type="checkbox" value="table"> table</label>
+            <label><input type="checkbox" value="blork"> blork</label>
+            <label><input type="checkbox" value="chair"> chair</label>
+            <label><input type="checkbox" value="snarp"> snarp</label>
+        </div>
+        <button onclick="nextSection()">Next</button>
+    </div>
+
+    <!-- SECTION 2: FILL IN THE BLANK -->
+    <div class="section">
+        <h2>Fill in the Blank</h2>
+        <p>If she _____ earlier, she would have caught the bus.</p>
+        <input type="text" id="fillBlank">
+        <button onclick="nextSection()">Next</button>
+    </div>
+
+    <!-- SECTION 3: READING -->
+    <div class="section">
+        <h2>Reading Comprehension</h2>
+        <p>Technology has transformed modern education by enabling online learning worldwide.</p>
+        <p>What is the main idea?</p>
+        <label><input type="radio" name="reading" value="a"> Education is difficult</label>
+        <label><input type="radio" name="reading" value="b"> Technology improves education</label>
+        <label><input type="radio" name="reading" value="c"> Online learning is expensive</label>
+        <button onclick="nextSection()">Next</button>
+    </div>
+
+    <!-- SECTION 4: WRITING -->
+    <div class="section">
+        <h2>Writing Sample (5 minutes)</h2>
+        <p>Do you think online education is better than traditional classroom learning? Explain.</p>
+        <textarea id="writing"></textarea>
+        <button onclick="submitTest()">Submit Test</button>
+    </div>
+
+</div>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
